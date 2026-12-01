@@ -1,0 +1,91 @@
+{
+ "layer": 21,
+ "n_test": 772,
+ "n_neurons": {
+  "magnitude": 169,
+  "modular": 237
+ },
+ "clean": {
+  "mag_dec_med_abs_err_cycles": 0.19353546888297402,
+  "mod_dec_units_acc": 0.9533678756476683,
+  "log_from_modular_med_abs_err": 0.6180815029095061
+ },
+ "rotate_-0.3": {
+  "mag_shift_cycles": 0.03264331817626953,
+  "mod_units_orig": 0.8950777202072538,
+  "mag_change_sd": 0.48124200105667114,
+  "mod_change_sd": 0.4712144434452057
+ },
+ "rotate_-0.2": {
+  "mag_shift_cycles": 0.03608512878417969,
+  "mod_units_orig": 0.8898963730569949,
+  "mag_change_sd": 0.4458150267601013,
+  "mod_change_sd": 0.47480493783950806
+ },
+ "rotate_-0.1": {
+  "mag_shift_cycles": 0.014776229858398438,
+  "mod_units_orig": 0.8937823834196891,
+  "mag_change_sd": 0.35100889205932617,
+  "mod_change_sd": 0.43325480818748474
+ },
+ "rotate_0.1": {
+  "mag_shift_cycles": 0.02593517303466797,
+  "mod_units_orig": 0.8911917098445595,
+  "mag_change_sd": 0.3510020971298218,
+  "mod_change_sd": 0.4326394200325012
+ },
+ "rotate_0.2": {
+  "mag_shift_cycles": 0.0850973129272461,
+  "mod_units_orig": 0.8950777202072538,
+  "mag_change_sd": 0.4487156569957733,
+  "mod_change_sd": 0.4721560776233673
+ },
+ "rotate_0.3": {
+  "mag_shift_cycles": 0.1328744888305664,
+  "mod_units_orig": 0.8886010362694301,
+  "mag_change_sd": 0.48906829953193665,
+  "mod_change_sd": 0.46764904260635376
+ },
+ "control_-0.3": {
+  "mag_shift_cycles": -0.111968994140625,
+  "mod_units_orig": 0.8924870466321243,
+  "mag_change_sd": 0.33467230200767517,
+  "mod_change_sd": 0.2657355070114136
+ },
+ "control_-0.2": {
+  "mag_shift_cycles": -0.07108020782470703,
+  "mod_units_orig": 0.9339378238341969,
+  "mag_change_sd": 0.24277254939079285,
+  "mod_change_sd": 0.18969783186912537
+ },
+ "control_-0.1": {
+  "mag_shift_cycles": -0.020015716552734375,
+  "mod_units_orig": 0.9455958549222798,
+  "mag_change_sd": 0.12674596905708313,
+  "mod_change_sd": 0.09640145301818848
+ },
+ "control_0.1": {
+  "mag_shift_cycles": -0.007625579833984375,
+  "mod_units_orig": 0.9494818652849741,
+  "mag_change_sd": 0.1270497739315033,
+  "mod_change_sd": 0.09596675634384155
+ },
+ "control_0.2": {
+  "mag_shift_cycles": -0.03764629364013672,
+  "mod_units_orig": 0.9261658031088082,
+  "mag_change_sd": 0.24506132304668427,
+  "mod_change_sd": 0.18891365826129913
+ },
+ "control_0.3": {
+  "mag_shift_cycles": -0.10657024383544922,
+  "mod_units_orig": 0.9041450777202072,
+  "mag_change_sd": 0.33823007345199585,
+  "mod_change_sd": 0.2656261920928955
+ },
+ "ablate": {
+  "mag_dec_med_abs_err": 0.2816549055600799,
+  "mod_units_orig": 0.9481865284974094,
+  "mag_change_sd": 0.3704369068145752,
+  "mod_change_sd": 0.37074533104896545
+ }
+}
