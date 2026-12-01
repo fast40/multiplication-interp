@@ -125,6 +125,13 @@ That project (same model; zero-shot `"{a} * {b} = "`, read at the trailing space
 - ~100 band (Exp 10 magnitude transplants): donors 850–999 give output < donor/2 in 30% of cases (1% for donors 100–300); in the band output/donor median 0.106 (IQR 0.101–0.110). 31% of band outputs are <100 (impossible if the model were writing the first token of a ≥1000 number), but outputs sit ~5 above D/10 and correlate only 0.20 with D. Undecided between decade aliasing and 4-digit overshoot → Exp 23.
 - Negative: far magnitude-transplant misses do not cluster at ×1.26 steps (mean |fractional cycle| 0.32; uniform 0.25).
 
+### 2026-12-01 — Exp 19: Log-space circles in this format (`scripts/circles.py`, `scripts/19_log_circles.py`, `results/log_circles.json`, planes in `results/cache/circles.npz`)
+- CPU, from cached `=` residuals (hidden_states[l] = stream entering layer l). Joint fit of circles in a, b, ab at 10 c/d; unique held-out share; control = max of same fit at 7 and 13 c/d. Two sets: all 2210 problems, and the independent grid a∈10..31 × b∈2..31 (660).
+- **Replicates, stronger than in the other project's format.** All problems, unique share (control): b appears at L16 0.152 (0.060), peaks L18 0.196 (0.041); a appears L17 0.043 (0.013), peaks L19 0.101 (0.008); ab is zero through L18, then L19 0.045, L20 0.157, **L21 0.275**, L22 0.261 (controls ≤0.008), fading to 0.03 by L31. Grid gives the same sequence (b L16 0.168; a L19 0.122; ab L21 0.248).
+- Timing matches the movers exactly: L15H14 (→b) writes into the stream entering L16, where b's circle first appears; L16H21 (→a) writes into L17, where a's circle starts.
+- Frequency sweep (product circle alone, 3–30 c/d): 10.0 is the top frequency at L20 (0.155), L22 (0.258), L24 (0.106; harmonics 20 and 30 next). Nothing at L18.
+- Product-circle planes (and a, b planes) for L14–31 fitted on all problems and saved for Exps 20–22.
+
 ## Status: COMPLETE
 The paper contains (1) a written and visual explanation of the mechanism (operand movers L15H14/L16H21 → magnitude "bump" + modular "comb" neuron families in L18–31), (2) controlled experiments (behavior grid, patching, probes, neuron selectivity), ablations (double dissociation vs random controls), and causal interventions that manipulate answers (transplants: 93% donor answer; donor-free steering of units digit, magnitude, and arbitrary targets with a confirmed precision prediction), and (3) a rendered LaTeX document `paper.pdf`.
 Open questions for future work: upstream computation of product residues from operand features; mechanism of the first token of 4-digit products; the ~100 failure band in magnitude transplants.
