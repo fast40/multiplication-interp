@@ -153,7 +153,7 @@ That project (same model; zero-shot `"{a} * {b} = "`, read at the trailing space
 - Rotate the L21 circle by ±0.2; metric = shift in logit(T) − logit(ab) (clean −10.3/−10.6; rotation moves it by +8.0/+7.7). Freeze one route at clean values (at `=`, layers ≥21) and report the share of the shift that survives (Δ = −0.2 / +0.2):
   - all MLP outputs: **4% / 4%** → the effect goes through MLPs, not straight into the unembedding; attention: 100% / 101% (no role).
   - magnitude family: 84% / 82%; modular family: 53% / 51%; both families: 41% / 39% → ~60% via the two families, ~36% via other MLP neurons.
-  - modular split: two-digit moduli (100/50/25/20, n=147 incl. layers <21… only ≥21 frozen): 56% / 54% kept; other moduli (2/5/10/3/…): 95% / 96%. **The modular route is entirely the two-digit neurons.**
+  - modular split: two-digit moduli (100/50/25/20; 132 neurons in layers ≥21): 56% / 54% kept; other moduli (2/5/10/3/…; 105 neurons): 95% / 96%. (Families restricted to layers ≥21: magnitude 169, modular 237.) **The modular route is entirely the two-digit neurons.**
 - Weights (share of each neuron's effective gate/up read vector in the circle plane at its layer; random mean 0.00045): magnitude mean 0.0029, modular 0.0025, other-shortlist **0.0133** (p90 0.029), the other project's 10 c/d neurons 0.0015. Top readers are almost all "other": L22N3432 (0.47 of its read vector in the plane), L22N2712 (0.41), L21N12465 (0.35), L21N7373 (0.30); two mod100 neurons (L23N133, L22N8393) in the top 12.
 - Caveat: freeze shares are not additive (frozen neurons also block their own downstream effects).
 - Revises Exp 21: the circle does reach the answer through MLP neurons, but mostly not through the magnitude family; it feeds the last-two-digit neurons and unclassified neurons.
@@ -162,6 +162,16 @@ That project (same model; zero-shot `"{a} * {b} = "`, read at the trailing space
 - Each shortlisted neuron's output pattern over tokens 100..999 (W_U·norm·W_down), 2-parameter wave fits. mod100/50/25/20 (n=147): median R² at 10 c/d 0.006 (7/13 c/d control 0.011), period-m linear 0.020; none ≥0.3. **Not misclassified** — they write genuinely linear (last-two-digit) patterns, read from a log-space input.
 - Log-space writers exist but sit in "other": 2.2% of "other" have 10 c/d output R² ≥0.3; top: L20N833 0.57, **L18N6230 0.54**, L20N9962 0.53, L19N1575 0.49, L22N3432 0.47, **L18N10722 0.44** (6230 and 10722 are the other project's layer-18 slide neurons; L22N3432 is also the top circle-plane reader → reads and writes the circle).
 - Emerging picture: log position (circle) → (i) neurons that vote log-periodically over answers and (ii) last-two-digit neurons. The tens digit is decoded last (L21–24, Exp 04), right as the circle peaks (L21) — hypothesis: the tens digit is derived from the log circle via the two-digit neurons. Not yet tested.
+
+### 2026-12-01 — Exp 23: Mover heads → operand circles (`scripts/23_heads_to_circles.py`, `results/heads_to_circles.json`)
+- Mean-ablate head outputs at `=` (all 2210 problems), refit the joint circles (Exp 19 method). Unique shares, b/a/ab:
+  - none: acc 99.8%; L18 b 0.196, a 0.088; L21 ab 0.275.
+  - random 3 heads (L15H3, L15H27, L16H5): identical to none.
+  - L15H14: acc 98.3%; b at L18 0.050; ab at L21 0.095. L15H15: acc 99.1%; b 0.113; ab 0.217.
+  - **L15H14+L15H15: acc 69.7%; b circle gone (L16 0.022, L18 0.006); ab circle gone (L21 −0.001).** a's share rises (0.203 at L18), as b's variance is removed.
+  - **L16H21: a circle gone (L17–19 0.004–0.012); ab at L21 0.033; but acc 97.1%.** b's share rises (0.315 at L18).
+  - all three movers: acc 76.2%; all circles ≤0.05.
+- Causal chain confirmed: L15H14/H15 write b's circle, L16H21 writes a's, and the product circle needs both. **But the product circle is not necessary for the answer**: with L16H21 ablated it is ~1/8 of its size and accuracy stays 97%. So the circle is a strong sufficient handle (Exp 20) but the model has another route to the product (consistent with the other project's circle ablation costing only ~11 pts). Mover heads redundantly carry more than the 10 c/d circle (Exp 05 showed these heads alone barely matter for accuracy).
 
 ## Status: COMPLETE
 The paper contains (1) a written and visual explanation of the mechanism (operand movers L15H14/L16H21 → magnitude "bump" + modular "comb" neuron families in L18–31), (2) controlled experiments (behavior grid, patching, probes, neuron selectivity), ablations (double dissociation vs random controls), and causal interventions that manipulate answers (transplants: 93% donor answer; donor-free steering of units digit, magnitude, and arbitrary targets with a confirmed precision prediction), and (3) a rendered LaTeX document `paper.pdf`.
