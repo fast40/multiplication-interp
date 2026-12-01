@@ -132,6 +132,18 @@ That project (same model; zero-shot `"{a} * {b} = "`, read at the trailing space
 - Frequency sweep (product circle alone, 3–30 c/d): 10.0 is the top frequency at L20 (0.155), L22 (0.258), L24 (0.106; harmonics 20 and 30 next). Nothing at L18.
 - Product-circle planes (and a, b planes) for L14–31 fitted on all problems and saved for Exps 20–22.
 
+### 2026-12-01 — Exp 20: Rotate the log circle ± align the comb (`scripts/20_rotate_comb.py`, `results/rotate_comb.json`)
+- Product circle (10 c/d) refit at L21 on a random half; tested on 400 held-out problems with ab∈130..780 (clean 100%). Rotation by Δ of a cycle (as in the other project), target T = round(ab·10^(Δ/10)). Comb = modular-family neurons set to the class mean for T mod 10 (or mod 120; problems whose T class has <3 members dropped, n≥382).
+- Results, Δ = −0.3 / −0.2 / −0.1 / +0.1 / +0.2 / +0.3, exact = T:
+  - rotate only: 6.8 / 9.2 / 7.5 / 9.5 / 12.5 / 7.2%; stays at original 38–58%; changed answers move the predicted direction 95–100%; median shift of moved answers ≈ Δ (−0.27 at −0.3, +0.12 at +0.2).
+  - comb (mod 10) only: 0.3–5% (units digit = T's 61–67%, magnitude unchanged).
+  - rotate + comb ablated: 11–17%; within ±2 of T 43–51%; units = T's only 14–19%; stays at original 10–24% → slides smoothly but loses the units digit.
+  - **rotate + comb mod 10: 54–69%**; units = T's 82–88%; median shift = Δ exactly.
+  - **rotate + comb mod 120: 72–90%** (84.8 / 84.5 / 87.0 / 90.3 / 83.2 / 72.2%).
+- Interpretation: the two-code prediction holds. Rotation alone mostly fails because the comb still votes for the original ending; with the comb aligned, a 2-D rotation of the log circle writes an arbitrary nearby target far better than Exp 15's magnitude-neuron class means (36%). The log circle is the magnitude handle; the modular family is the ending handle.
+- Difference from the other project: collapse to an operand is ~0% here (vs most changed answers there) — likely the few-shot format.
+- Caveat: comb class means average modular activations over all problems with that residue (they include other test problems, but not the problem itself unless its own product has T's residue).
+
 ## Status: COMPLETE
 The paper contains (1) a written and visual explanation of the mechanism (operand movers L15H14/L16H21 → magnitude "bump" + modular "comb" neuron families in L18–31), (2) controlled experiments (behavior grid, patching, probes, neuron selectivity), ablations (double dissociation vs random controls), and causal interventions that manipulate answers (transplants: 93% donor answer; donor-free steering of units digit, magnitude, and arbitrary targets with a confirmed precision prediction), and (3) a rendered LaTeX document `paper.pdf`.
 Open questions for future work: upstream computation of product residues from operand features; mechanism of the first token of 4-digit products; the ~100 failure band in magnitude transplants.
