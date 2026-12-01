@@ -1,0 +1,1264 @@
+{
+ "donor850_999": {
+  "n": 500,
+  "n_band": 105,
+  "band_frac": 0.21,
+  "band_second_digit": 0.4666666666666667,
+  "band_second_nl": 0.37142857142857144,
+  "band_first_any_is_number": 0.8380952380952381,
+  "band_out_lt_100": 0.3523809523809524,
+  "band_ratio_med": 0.10649087221095335,
+  "nonband_second_nl": 0.9240506329113924,
+  "band_examples": [
+   {
+    "rec": 804,
+    "D": 979,
+    "first_num": 220,
+    "first_any": "220",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9087691307067871
+   },
+   {
+    "rec": 11,
+    "D": 880,
+    "first_num": 130,
+    "first_any": "130",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.904518723487854
+   },
+   {
+    "rec": 934,
+    "D": 902,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.0746597871184349
+   },
+   {
+    "rec": 1807,
+    "D": 924,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.01805471070110798
+   },
+   {
+    "rec": 1565,
+    "D": 918,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.0007791620446369052
+   },
+   {
+    "rec": 1530,
+    "D": 874,
+    "first_num": 94,
+    "first_any": "94",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9102530479431152
+   },
+   {
+    "rec": 800,
+    "D": 901,
+    "first_num": 102,
+    "first_any": " ",
+    "second": "132",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 1.0024560737065258e-08
+   },
+   {
+    "rec": 1535,
+    "D": 910,
+    "first_num": 104,
+    "first_any": "104",
+    "second": "9",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.013491382822394371
+   },
+   {
+    "rec": 922,
+    "D": 994,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.11755547672510147
+   },
+   {
+    "rec": 248,
+    "D": 918,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "8",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.030514108017086983
+   },
+   {
+    "rec": 0,
+    "D": 910,
+    "first_num": 10,
+    "first_any": "10",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8984270691871643
+   },
+   {
+    "rec": 1555,
+    "D": 989,
+    "first_num": 105,
+    "first_any": "105",
+    "second": "6",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.022906742990016937
+   },
+   {
+    "rec": 104,
+    "D": 952,
+    "first_num": 88,
+    "first_any": " ",
+    "second": "88",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 4.367215034051242e-09
+   },
+   {
+    "rec": 683,
+    "D": 966,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "6",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.007922633551061153
+   },
+   {
+    "rec": 1447,
+    "D": 890,
+    "first_num": 129,
+    "first_any": " ",
+    "second": "129",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 2.2591588599851775e-09
+   },
+   {
+    "rec": 1550,
+    "D": 900,
+    "first_num": 96,
+    "first_any": "96",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9226531982421875
+   },
+   {
+    "rec": 2015,
+    "D": 910,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.14440767467021942
+   },
+   {
+    "rec": 1953,
+    "D": 957,
+    "first_num": 106,
+    "first_any": "106",
+    "second": "6",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.07067114114761353
+   },
+   {
+    "rec": 207,
+    "D": 968,
+    "first_num": 104,
+    "first_any": "104",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.0507303848862648
+   },
+   {
+    "rec": 1000,
+    "D": 969,
+    "first_num": 135,
+    "first_any": "135",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8357526063919067
+   },
+   {
+    "rec": 32,
+    "D": 992,
+    "first_num": 107,
+    "first_any": "107",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.009492714889347553
+   },
+   {
+    "rec": 947,
+    "D": 966,
+    "first_num": 107,
+    "first_any": " ",
+    "second": "675",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 1.302681518211557e-08
+   },
+   {
+    "rec": 936,
+    "D": 936,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.017905451357364655
+   },
+   {
+    "rec": 271,
+    "D": 976,
+    "first_num": 104,
+    "first_any": "104",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.7018710970878601
+   },
+   {
+    "rec": 2063,
+    "D": 902,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.00933043472468853
+   },
+   {
+    "rec": 655,
+    "D": 880,
+    "first_num": 90,
+    "first_any": "90",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9146469831466675
+   },
+   {
+    "rec": 1511,
+    "D": 864,
+    "first_num": 88,
+    "first_any": "88",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9035975933074951
+   },
+   {
+    "rec": 776,
+    "D": 966,
+    "first_num": 168,
+    "first_any": " ",
+    "second": "588",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 2.8046579814144934e-07
+   },
+   {
+    "rec": 1408,
+    "D": 940,
+    "first_num": 9,
+    "first_any": " ",
+    "second": "369",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 5.411049741610441e-08
+   },
+   {
+    "rec": 1289,
+    "D": 884,
+    "first_num": 100,
+    "first_any": " ",
+    "second": "504",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 4.8155921916759326e-08
+   },
+   {
+    "rec": 1079,
+    "D": 976,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "6",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.005397651810199022
+   },
+   {
+    "rec": 562,
+    "D": 936,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.03742257133126259
+   },
+   {
+    "rec": 1797,
+    "D": 930,
+    "first_num": 101,
+    "first_any": "101",
+    "second": "6",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.009443540126085281
+   },
+   {
+    "rec": 1359,
+    "D": 948,
+    "first_num": 39,
+    "first_any": " ",
+    "second": "273",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 9.020534541548386e-09
+   },
+   {
+    "rec": 344,
+    "D": 896,
+    "first_num": 8,
+    "first_any": "8",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8908677697181702
+   },
+   {
+    "rec": 1070,
+    "D": 850,
+    "first_num": 145,
+    "first_any": "145",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9183700680732727
+   },
+   {
+    "rec": 1986,
+    "D": 918,
+    "first_num": 92,
+    "first_any": "92",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9338958263397217
+   },
+   {
+    "rec": 2197,
+    "D": 902,
+    "first_num": 98,
+    "first_any": " ",
+    "second": "686",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 2.2718374736996338e-07
+   },
+   {
+    "rec": 502,
+    "D": 936,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.017925500869750977
+   },
+   {
+    "rec": 1228,
+    "D": 992,
+    "first_num": 108,
+    "first_any": "108",
+    "second": "8",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.06793659180402756
+   },
+   {
+    "rec": 1392,
+    "D": 855,
+    "first_num": 80,
+    "first_any": "80",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9077273607254028
+   },
+   {
+    "rec": 1727,
+    "D": 923,
+    "first_num": 92,
+    "first_any": "92",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.939372718334198
+   },
+   {
+    "rec": 1232,
+    "D": 901,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.06618375331163406
+   },
+   {
+    "rec": 1427,
+    "D": 936,
+    "first_num": 105,
+    "first_any": "105",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.03248281031847
+   },
+   {
+    "rec": 1355,
+    "D": 990,
+    "first_num": 117,
+    "first_any": "117",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8676679134368896
+   },
+   {
+    "rec": 378,
+    "D": 936,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.010943222790956497
+   },
+   {
+    "rec": 370,
+    "D": 968,
+    "first_num": 98,
+    "first_any": "98",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8737115859985352
+   },
+   {
+    "rec": 755,
+    "D": 990,
+    "first_num": 21,
+    "first_any": " ",
+    "second": "147",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 1.6845316253011333e-09
+   },
+   {
+    "rec": 1857,
+    "D": 870,
+    "first_num": 84,
+    "first_any": "84",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9192531704902649
+   },
+   {
+    "rec": 1816,
+    "D": 920,
+    "first_num": 96,
+    "first_any": " ",
+    "second": "192",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 6.4414211742302996e-09
+   },
+   {
+    "rec": 653,
+    "D": 961,
+    "first_num": 96,
+    "first_any": "96",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9334223866462708
+   },
+   {
+    "rec": 39,
+    "D": 928,
+    "first_num": 104,
+    "first_any": "104",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.017726285383105278
+   },
+   {
+    "rec": 393,
+    "D": 948,
+    "first_num": 9,
+    "first_any": " ",
+    "second": "714",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 1.84512618517374e-08
+   },
+   {
+    "rec": 1132,
+    "D": 868,
+    "first_num": 62,
+    "first_any": " ",
+    "second": "62",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 9.09550101901857e-10
+   },
+   {
+    "rec": 1849,
+    "D": 962,
+    "first_num": 105,
+    "first_any": "105",
+    "second": "6",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.012779631651937962
+   },
+   {
+    "rec": 652,
+    "D": 928,
+    "first_num": 9,
+    "first_any": "9",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8296555876731873
+   },
+   {
+    "rec": 1424,
+    "D": 897,
+    "first_num": 84,
+    "first_any": "84",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.90664142370224
+   },
+   {
+    "rec": 901,
+    "D": 896,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "8",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.03188813477754593
+   },
+   {
+    "rec": 17,
+    "D": 868,
+    "first_num": 190,
+    "first_any": "190",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8946070075035095
+   },
+   {
+    "rec": 1722,
+    "D": 990,
+    "first_num": 107,
+    "first_any": "107",
+    "second": "5",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.002305194502696395
+   },
+   {
+    "rec": 1821,
+    "D": 990,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.001488206908106804
+   },
+   {
+    "rec": 1849,
+    "D": 910,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "8",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.008790690451860428
+   },
+   {
+    "rec": 1569,
+    "D": 992,
+    "first_num": 98,
+    "first_any": "98",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9035300612449646
+   },
+   {
+    "rec": 2017,
+    "D": 988,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.029155414551496506
+   },
+   {
+    "rec": 1818,
+    "D": 900,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.10422871261835098
+   },
+   {
+    "rec": 227,
+    "D": 990,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "8",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.0018968553049489856
+   },
+   {
+    "rec": 941,
+    "D": 975,
+    "first_num": 105,
+    "first_any": "105",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.029023628681898117
+   },
+   {
+    "rec": 2100,
+    "D": 864,
+    "first_num": 84,
+    "first_any": "84",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9094012379646301
+   },
+   {
+    "rec": 713,
+    "D": 954,
+    "first_num": 104,
+    "first_any": "104",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.028806772083044052
+   },
+   {
+    "rec": 1716,
+    "D": 986,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "3",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.005731156561523676
+   },
+   {
+    "rec": 1897,
+    "D": 920,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.2003559172153473
+   },
+   {
+    "rec": 1186,
+    "D": 990,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.010933973826467991
+   },
+   {
+    "rec": 1963,
+    "D": 936,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "5",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.04409777373075485
+   },
+   {
+    "rec": 1167,
+    "D": 858,
+    "first_num": 96,
+    "first_any": " ",
+    "second": "192",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 9.158675595699606e-09
+   },
+   {
+    "rec": 651,
+    "D": 910,
+    "first_num": 38,
+    "first_any": "38",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8874862790107727
+   },
+   {
+    "rec": 1381,
+    "D": 990,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.025855692103505135
+   },
+   {
+    "rec": 1643,
+    "D": 864,
+    "first_num": 159,
+    "first_any": " ",
+    "second": "159",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 6.1077027879719026e-09
+   },
+   {
+    "rec": 1772,
+    "D": 869,
+    "first_num": 183,
+    "first_any": "183",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9335491061210632
+   },
+   {
+    "rec": 2147,
+    "D": 858,
+    "first_num": 86,
+    "first_any": "86",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8968995213508606
+   },
+   {
+    "rec": 192,
+    "D": 970,
+    "first_num": 84,
+    "first_any": "84",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9299910068511963
+   },
+   {
+    "rec": 1858,
+    "D": 972,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "1",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.004488630685955286
+   },
+   {
+    "rec": 1606,
+    "D": 972,
+    "first_num": 102,
+    "first_any": "102",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9243557453155518
+   },
+   {
+    "rec": 345,
+    "D": 912,
+    "first_num": 12,
+    "first_any": " ",
+    "second": "42",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 8.863422218396977e-10
+   },
+   {
+    "rec": 1727,
+    "D": 930,
+    "first_num": 92,
+    "first_any": "92",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9268611669540405
+   },
+   {
+    "rec": 421,
+    "D": 990,
+    "first_num": 108,
+    "first_any": "108",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.20499901473522186
+   },
+   {
+    "rec": 597,
+    "D": 925,
+    "first_num": 9,
+    "first_any": "9",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8786939382553101
+   },
+   {
+    "rec": 143,
+    "D": 988,
+    "first_num": 103,
+    "first_any": "103",
+    "second": "7",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.001691842102445662
+   },
+   {
+    "rec": 2069,
+    "D": 910,
+    "first_num": 170,
+    "first_any": "170",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9154004454612732
+   },
+   {
+    "rec": 1263,
+    "D": 961,
+    "first_num": 105,
+    "first_any": "105",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.10352826863527298
+   },
+   {
+    "rec": 1977,
+    "D": 994,
+    "first_num": 108,
+    "first_any": "108",
+    "second": "4",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.019051339477300644
+   },
+   {
+    "rec": 423,
+    "D": 962,
+    "first_num": 105,
+    "first_any": "105",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.545108437538147
+   },
+   {
+    "rec": 886,
+    "D": 992,
+    "first_num": 114,
+    "first_any": "114",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.7572152614593506
+   },
+   {
+    "rec": 479,
+    "D": 984,
+    "first_num": 8,
+    "first_any": "8",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.889228105545044
+   },
+   {
+    "rec": 1217,
+    "D": 968,
+    "first_num": 102,
+    "first_any": " ",
+    "second": "858",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 2.5425043759241817e-07
+   },
+   {
+    "rec": 1598,
+    "D": 984,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.052855782210826874
+   },
+   {
+    "rec": 1470,
+    "D": 880,
+    "first_num": 88,
+    "first_any": "88",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8821209669113159
+   },
+   {
+    "rec": 1493,
+    "D": 925,
+    "first_num": 90,
+    "first_any": "90",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9219372868537903
+   },
+   {
+    "rec": 1378,
+    "D": 960,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.05921739712357521
+   },
+   {
+    "rec": 1101,
+    "D": 961,
+    "first_num": 90,
+    "first_any": "90",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9003716707229614
+   },
+   {
+    "rec": 752,
+    "D": 870,
+    "first_num": 84,
+    "first_any": "84",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9348376989364624
+   },
+   {
+    "rec": 1120,
+    "D": 986,
+    "first_num": 105,
+    "first_any": "105",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.04476520046591759
+   },
+   {
+    "rec": 478,
+    "D": 858,
+    "first_num": 90,
+    "first_any": "90",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9025213122367859
+   },
+   {
+    "rec": 936,
+    "D": 969,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.020230213180184364
+   },
+   {
+    "rec": 945,
+    "D": 946,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "0",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.019865836948156357
+   },
+   {
+    "rec": 465,
+    "D": 986,
+    "first_num": 100,
+    "first_any": "100",
+    "second": "5",
+    "second_is_digit": true,
+    "second_is_nl": false,
+    "p_nl": 0.010039269924163818
+   }
+  ],
+  "band_4digit_value_minus_D_median": 78.0,
+  "band_nl": {
+   "n": 39,
+   "ratio_med": 0.10021786492374728,
+   "frac_ratio_0_085_0_13": 0.6666666666666666,
+   "firsts": [
+    8,
+    8,
+    9,
+    9,
+    10,
+    38,
+    80,
+    84,
+    84,
+    84,
+    84,
+    84,
+    86,
+    88,
+    88,
+    90,
+    90,
+    90,
+    90,
+    92,
+    92,
+    92,
+    94,
+    96,
+    96,
+    98,
+    98,
+    102,
+    104,
+    105,
+    114,
+    117,
+    130,
+    135,
+    145,
+    170,
+    183,
+    190,
+    220
+   ]
+  }
+ },
+ "donor300_600": {
+  "n": 500,
+  "n_band": 12,
+  "band_frac": 0.024,
+  "band_second_digit": 0.0,
+  "band_second_nl": 0.9166666666666666,
+  "band_first_any_is_number": 0.9166666666666666,
+  "band_out_lt_100": 0.75,
+  "band_ratio_med": 0.11043262513850749,
+  "nonband_second_nl": 0.9569672131147541,
+  "band_examples": [
+   {
+    "rec": 659,
+    "D": 472,
+    "first_num": 190,
+    "first_any": "190",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8996150493621826
+   },
+   {
+    "rec": 1100,
+    "D": 572,
+    "first_num": 60,
+    "first_any": "60",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9178964495658875
+   },
+   {
+    "rec": 840,
+    "D": 405,
+    "first_num": 46,
+    "first_any": "46",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9101782441139221
+   },
+   {
+    "rec": 997,
+    "D": 546,
+    "first_num": 54,
+    "first_any": "54",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9143441319465637
+   },
+   {
+    "rec": 1934,
+    "D": 407,
+    "first_num": 46,
+    "first_any": "46",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9105665683746338
+   },
+   {
+    "rec": 219,
+    "D": 506,
+    "first_num": 12,
+    "first_any": "12",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.4606432318687439
+   },
+   {
+    "rec": 750,
+    "D": 364,
+    "first_num": 42,
+    "first_any": "42",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.915054440498352
+   },
+   {
+    "rec": 0,
+    "D": 364,
+    "first_num": 20,
+    "first_any": "20",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.8847576975822449
+   },
+   {
+    "rec": 1816,
+    "D": 341,
+    "first_num": 192,
+    "first_any": "192",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9335225820541382
+   },
+   {
+    "rec": 759,
+    "D": 506,
+    "first_num": 231,
+    "first_any": " ",
+    "second": "231",
+    "second_is_digit": false,
+    "second_is_nl": false,
+    "p_nl": 2.566260759451211e-09
+   },
+   {
+    "rec": 101,
+    "D": 510,
+    "first_num": 55,
+    "first_any": "55",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9035380482673645
+   },
+   {
+    "rec": 187,
+    "D": 528,
+    "first_num": 24,
+    "first_any": "24",
+    "second": "\n",
+    "second_is_digit": false,
+    "second_is_nl": true,
+    "p_nl": 0.9021188020706177
+   }
+  ],
+  "band_4digit_value_minus_D_median": null,
+  "band_nl": {
+   "n": 11,
+   "ratio_med": 0.10784313725490197,
+   "frac_ratio_0_085_0_13": 0.5454545454545454,
+   "firsts": [
+    12,
+    20,
+    24,
+    42,
+    46,
+    46,
+    54,
+    55,
+    60,
+    190,
+    192
+   ]
+  }
+ }
+}
