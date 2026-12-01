@@ -184,6 +184,16 @@ That project (same model; zero-shot `"{a} * {b} = "`, read at the trailing space
 - These are exactly the layers that write the product circle (it appears in the stream entering L19–21), and the frequencies match the other project's layer-18 neurons (3 and 10 c/d). This quantifies the user's observation of log-periodic votes at layer 18.
 - Family direct contributions: magnitude family best fit 3 c/d (R² 0.136, peaked on the answer) — a broad log-space bump (×2.15 per cycle), not a 10 c/d comb; modular family linear period 10 (R² 0.022), no log structure.
 
-## Status: COMPLETE
+### 2026-12-01 — Figure: `figures/fig_logspace` (`scripts/26_fig_logspace.py`)
+- (a) circle shares by layer with controls and mover-head markers (Exp 19); (b) MLP-vote log periodogram, MLP 18–20 vs 22 (Exp 25); (c) exact-T rate under rotation ± comb (Exp 20); (d) circle shares and accuracy under head ablations (Exp 23). Checked visually.
+
+### Phase 2 summary (2026-12-01)
+- Supported: mover heads (L15H14/H15 → b, L16H21 → a) build 10 c/d log circles of the operands at `=` (L16–19), MLPs 18–20 cast log-periodic votes (3 and 10 c/d) and form a product circle (peak L21); rotating it plus aligning the modular comb writes a chosen nearby answer 72–90% of the time.
+- Revised: the circle's effect runs through MLPs, ~17% via the magnitude family, ~45% via the last-two-digit (mod 100/50/25/20) neurons, the rest via unclassified neurons; the magnitude family's own vote is a broad 3 c/d log bump. The circle is sufficient but not necessary (L16H21 ablation removes it, accuracy 97%).
+- ~100 band explained: half overshoot past 1000, a third decade alias (≈D/10).
+- Next open question: what is the circle-independent route to the product (the one that survives L16H21 ablation)? And does the circle → two-digit-neuron path compute the tens digit?
+- Paper not yet updated with Phase 2.
+
+## Status: Phase 1 paper complete; Phase 2 experiments done, not yet in the paper
 The paper contains (1) a written and visual explanation of the mechanism (operand movers L15H14/L16H21 → magnitude "bump" + modular "comb" neuron families in L18–31), (2) controlled experiments (behavior grid, patching, probes, neuron selectivity), ablations (double dissociation vs random controls), and causal interventions that manipulate answers (transplants: 93% donor answer; donor-free steering of units digit, magnitude, and arbitrary targets with a confirmed precision prediction), and (3) a rendered LaTeX document `paper.pdf`.
 Open questions for future work: upstream computation of product residues from operand features; mechanism of the first token of 4-digit products; the ~100 failure band in magnitude transplants.
