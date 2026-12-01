@@ -115,6 +115,16 @@
 - 8 figures (schematic, behavior, patching, probes, neurons, group decomposition, interventions) + 2 tables; all numbers taken from results/ files logged above. Visually checked every page.
 - Corrections made while writing: table of transplant examples is 6 of 12 random printed examples (stated in caption); magnitude precision stated as 5–8% (from Exp 14B), not ±5%.
 
+## Phase 2: link to the log-space periodicity project (~/github/multiplication)
+That project (same model; zero-shot `"{a} * {b} = "`, read at the trailing space) found: a 10-cycles-per-decade circle in log10(ab) at the answer position, forming L19–22 (16% of variance at L22); operand circles at the answer position (b at L16, a at L17–18, never at the operand tokens); thousands of 10 c/d neurons in L20–23; rotating the circle slides answers by the predicted factor but mostly collapses them to an operand. Hypothesis: the magnitude "bump" here is read out from that log-space code, i.e. two Fourier codes in two coordinates (linear: residues → modular family; log: magnitude family). Plan: Exps 18–24 below.
+- Environment note (2026-12-01): `nvidia-smi` fails (driver 615 kernel module vs 620 userland, reboot pending) but torch CUDA works.
+
+### 2026-12-01 — Exp 18: Cross-repo checks (`scripts/18_crossrepo_checks.py`, `results/crossrepo_checks.json`, CPU only)
+- Using the other project's all-layer periodogram (log-space R² per neuron, its prompt format) on this repo's families: magnitude median log R² 0.165 (79/209 ≥0.2, carrying 2.06 of 3.66 DLA); modular 0.019 (3/285); other 0.039; baseline L14–31 0.040. Clean dissociation: modular = linear-periodic, magnitude = log-structured. But 56/79 magnitude hits are <2 cycles/decade, which that periodogram flags as trend-like → largely restates "tracks log magnitude".
+- 10 c/d neurons in the 1080-neuron top-DLA shortlist: 20 (0 magnitude, 1 modular, 19 other), vs ~27 expected at the base rate (6385 of 258k neurons in L14–31). Not enriched among direct answer writers → the 10 c/d circle is more likely an intermediate than a direct vote.
+- ~100 band (Exp 10 magnitude transplants): donors 850–999 give output < donor/2 in 30% of cases (1% for donors 100–300); in the band output/donor median 0.106 (IQR 0.101–0.110). 31% of band outputs are <100 (impossible if the model were writing the first token of a ≥1000 number), but outputs sit ~5 above D/10 and correlate only 0.20 with D. Undecided between decade aliasing and 4-digit overshoot → Exp 23.
+- Negative: far magnitude-transplant misses do not cluster at ×1.26 steps (mean |fractional cycle| 0.32; uniform 0.25).
+
 ## Status: COMPLETE
 The paper contains (1) a written and visual explanation of the mechanism (operand movers L15H14/L16H21 → magnitude "bump" + modular "comb" neuron families in L18–31), (2) controlled experiments (behavior grid, patching, probes, neuron selectivity), ablations (double dissociation vs random controls), and causal interventions that manipulate answers (transplants: 93% donor answer; donor-free steering of units digit, magnitude, and arbitrary targets with a confirmed precision prediction), and (3) a rendered LaTeX document `paper.pdf`.
 Open questions for future work: upstream computation of product residues from operand features; mechanism of the first token of 4-digit products; the ~100 failure band in magnitude transplants.
